@@ -1,0 +1,25 @@
+﻿{
+  "schemaVersion": 1,
+  "registryId": "pie-official",
+  "name": "Pie AICut 官方资产源",
+  "description": "Pie AICut 官方可下载 Cycles 烘焙地理包、转场、动效与主题资产索引（由 GitHub Releases 分发）。",
+  "updatedAt": "2026-12-07T00:00:00Z",
+  "assets": [
+    {
+      "schemaVersion": 1,
+      "id": "geopack-china-cycles-8k",
+      "kind": "geopack",
+      "name": "中国全景 Cycles 8K 烘焙底图",
+      "version": "1.0.0",
+      "description": "Blender Cycles 路径追踪离线烘焙的中国及东亚全景 8K 地形光影底图（8192×5174 WebP，5.87 MB，LAEA 104°E/35°N 像素级对齐）。",
+      "author": "Pie AICut Official",
+      "license": "GPL-3.0-or-later",
+      "attribution": "Copernicus GLO-30/90 · Natural Earth · Blender Cycles Baked",
+      "entry": "basemap.webp",
+      "tags": ["map", "china", "east-asia", "cycles", "8k", "baked", "history"],
+      "trustLevel": "data",
+      "sha256": "9194dcae5d692c27640546abbe151acbde18515f2f321c28f3f9fd2f1bd8d9d4",
+      "downloadUrl": "https://github.com/dsyze/pie-aicut-assets/releases/download/geopack-china-cycles-8k-v1.0.0/basemap.webp"
+    }
+  ]
+}
