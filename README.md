@@ -1,4 +1,4 @@
-﻿# Pie AICut Official Assets
+# Pie AICut Official Assets
 
 Official downloadable assets (Cycles-baked geopacks, transitions, themes, and motion packs) for [Pie AICut](https://github.com/dsyze/mappie-studio).
 
