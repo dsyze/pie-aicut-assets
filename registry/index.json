@@ -3,7 +3,7 @@
   "registryId": "pie-official",
   "name": "Pie AICut 官方资产源",
   "description": "Pie AICut 官方可下载 Cycles 烘焙地理包、SIL OFL 1.1 开源字体、CC-BY 4.0 纪录片配乐、转场与动效资产索引（由 GitHub Releases 分发）。",
-  "updatedAt": "2026-12-07T00:00:00Z",
+  "updatedAt": "2026-12-08T04:38:00Z",
   "assets": [
     {
       "schemaVersion": 1,
@@ -350,6 +350,32 @@
       "trustLevel": "data",
       "sha256": "149cde92f910f1c9009ccedde33a43d7056423b16b6fbd8589f084fb71241523",
       "downloadUrl": "https://github.com/dsyze/pie-aicut-assets/releases/download/bgm-cc-by-v1.0.0/heroic-age.mp3"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "media-xinhai-audio-pack",
+      "kind": "media",
+      "name": "《辛亥革命》39 场完整旁白 + 纪录片配乐包",
+      "version": "1.0.0",
+      "description": "《辛亥革命全景》39 场中文旁白（S01–S39.mp3）与 Kevin MacLeod 经典纪录片配乐《Crusade - Heavy Industry》（CC-BY 4.0）完整音频包，下载后自动解压到资产目录。",
+      "author": "Pie AICut Official & Kevin MacLeod",
+      "license": "CC-BY-4.0",
+      "attribution": "Narration: Pie AICut Sample · BGM: Crusade - Heavy Industry by Kevin MacLeod (incompetech.com) — CC BY 4.0",
+      "entry": "S01.mp3",
+      "sizeBytes": 23596714,
+      "durationSec": 794,
+      "tags": [
+        "xinhai",
+        "voiceover",
+        "narration",
+        "bgm",
+        "history",
+        "documentary",
+        "sample"
+      ],
+      "trustLevel": "data",
+      "sha256": "dfce8cca6bb38b68205ef942e21b2c8b6c87aea12e7728a48063619c982cad9e",
+      "downloadUrl": "https://github.com/dsyze/pie-aicut-assets/releases/download/media-xinhai-audio-pack-v1.0.0/xinhai-audio-pack.zip"
     }
   ]
 }
