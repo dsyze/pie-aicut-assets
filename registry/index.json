@@ -2,34 +2,9 @@
   "schemaVersion": 1,
   "registryId": "pie-official",
   "name": "Pie AICut 官方资产源",
-  "description": "Pie AICut 官方可下载 Cycles 烘焙地理包、SIL OFL 1.1 开源字体、CC-BY 4.0 纪录片配乐、转场与动效资产索引（由 GitHub Releases 分发）。",
-  "updatedAt": "2026-12-08T04:38:00Z",
+  "description": "Pie AICut 通用官方资产源：SIL OFL 1.1 开源字体与 CC-BY 4.0 纪录片/科普配乐（由 GitHub Releases 分发；历史地图演示资产独立托管于 registry/map-kit.json）。",
+  "updatedAt": "2026-12-08T05:00:00Z",
   "assets": [
-    {
-      "schemaVersion": 1,
-      "id": "geopack-china-cycles-8k",
-      "kind": "geopack",
-      "name": "中国全景 Cycles 8K 烘焙底图",
-      "version": "1.0.0",
-      "description": "Blender Cycles 路径追踪离线烘焙的中国及东亚全景 8K 地形光影底图（8192×5174 WebP，5.87 MB，LAEA 104°E/35°N 像素级对齐）。",
-      "author": "Pie AICut Official",
-      "license": "GPL-3.0-or-later",
-      "attribution": "Copernicus GLO-30/90 · Natural Earth · Blender Cycles Baked",
-      "entry": "basemap.webp",
-      "tags": [
-        "map",
-        "china",
-        "east-asia",
-        "cycles",
-        "8k",
-        "baked",
-        "history"
-      ],
-      "trustLevel": "data",
-      "sizeBytes": 6151782,
-      "sha256": "9194dcae5d692c27640546abbe151acbde18515f2f321c28f3f9fd2f1bd8d9d4",
-      "downloadUrl": "https://github.com/dsyze/pie-aicut-assets/releases/download/geopack-china-cycles-8k-v1.0.0/basemap.webp"
-    },
     {
       "schemaVersion": 1,
       "id": "font-noto-serif-sc",
@@ -350,32 +325,6 @@
       "trustLevel": "data",
       "sha256": "149cde92f910f1c9009ccedde33a43d7056423b16b6fbd8589f084fb71241523",
       "downloadUrl": "https://github.com/dsyze/pie-aicut-assets/releases/download/bgm-cc-by-v1.0.0/heroic-age.mp3"
-    },
-    {
-      "schemaVersion": 1,
-      "id": "media-xinhai-audio-pack",
-      "kind": "media",
-      "name": "《辛亥革命》39 场完整旁白 + 纪录片配乐包",
-      "version": "1.0.0",
-      "description": "《辛亥革命全景》39 场中文旁白（S01–S39.mp3）与 Kevin MacLeod 经典纪录片配乐《Crusade - Heavy Industry》（CC-BY 4.0）完整音频包，下载后自动解压到资产目录。",
-      "author": "Pie AICut Official & Kevin MacLeod",
-      "license": "CC-BY-4.0",
-      "attribution": "Narration: Pie AICut Sample · BGM: Crusade - Heavy Industry by Kevin MacLeod (incompetech.com) — CC BY 4.0",
-      "entry": "S01.mp3",
-      "sizeBytes": 23596714,
-      "durationSec": 794,
-      "tags": [
-        "xinhai",
-        "voiceover",
-        "narration",
-        "bgm",
-        "history",
-        "documentary",
-        "sample"
-      ],
-      "trustLevel": "data",
-      "sha256": "dfce8cca6bb38b68205ef942e21b2c8b6c87aea12e7728a48063619c982cad9e",
-      "downloadUrl": "https://github.com/dsyze/pie-aicut-assets/releases/download/media-xinhai-audio-pack-v1.0.0/xinhai-audio-pack.zip"
     }
   ]
 }
