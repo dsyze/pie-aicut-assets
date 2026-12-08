@@ -1,6 +1,6 @@
 # Pie AICut Official Assets
 
-Official downloadable assets (Cycles-baked geopacks, SIL OFL 1.1 open-source fonts, and CC-BY 4.0 documentary BGM) for [Pie AICut](https://github.com/dsyze/mappie-studio).
+Official downloadable assets (Cycles-baked geopacks, SIL OFL 1.1 open-source fonts, CC-BY 4.0 documentary BGM, and CC0 / CC-BY recorded SFX) for [Pie AICut](https://github.com/dsyze/mappie-studio).
 
 ## Registry Index
 
@@ -34,6 +34,26 @@ Official downloadable assets (Cycles-baked geopacks, SIL OFL 1.1 open-source fon
 | `bgm-km-dark-times` | Dark Times | 3:04 | 3.50 MB | Kevin MacLeod (incompetech.com) CC-BY 4.0 |
 | `bgm-km-heroic-age` | Heroic Age | 1:37 | 1.86 MB | Kevin MacLeod (incompetech.com) CC-BY 4.0 |
 
+## Recorded SFX (`sfx-rec-v1.0.0`, CC0 / CC-BY)
+
+Real recordings from Freesound and Wikimedia Commons, loudness-normalized (one-shots -12 LUFS short-term, ambience beds -20 LUFS integrated, peak ≤ -1 dBFS), OGG Vorbis. Installed packs appear in Pie AICut `sfx_search`; CC-BY entries must be credited in the video end card or description using the `attribution` field.
+
+| Asset ID | Name | Category | Duration | Size | Credit |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `sfx-rec-audience-laughter` | 观众笑声 | comedy | 0:10 | 221 KB | "File:72843 lonemonk approx-800-laughter-only-1.wav" by lonemonk on freesound.org (https://commons.wikimedia.org/wiki/File:72843_lonemonk_approx-800-laughter-only-1.wav) — Licensed under CC BY 3.0 |
+| `sfx-rec-applause` | 观众掌声 | comedy | 0:10 | 156 KB | mrrap4food — CC0-1.0 (no attribution required) |
+| `sfx-rec-city-sirens` | 警笛环绕的城市背景 | documentary | 0:29 | 475 KB | lezer — CC0-1.0 (no attribution required) |
+| `sfx-rec-rain-thunder` | 雨声与雷声 | documentary | 1:00 | 860 KB | ezwa — CC0-1.0 (no attribution required) |
+| `sfx-rec-city-street` | 城市街道 | documentary | 1:00 | 1290 KB | "snowstorm city 02 171211_1249.wav" by klankbeeld (https://freesound.org/people/klankbeeld/sounds/413608/) — Licensed under CC BY 4.0 |
+| `sfx-rec-ocean-waves` | 海浪 | documentary | 0:32 | 454 KB | Masou — CC0-1.0 (no attribution required) |
+| `sfx-rec-fire-crackle` | 火焰燃烧 | foley | 0:09 | 267 KB | Mjeno — CC0-1.0 (no attribution required) |
+| `sfx-rec-mountain-stream` | 山间溪流 | documentary | 1:00 | 995 KB | "mountain stream" by Eelke (https://freesound.org/people/Eelke/sounds/462625/) — Licensed under CC BY 4.0 |
+| `sfx-rec-bar-crowd` | 人群嘈杂（酒吧） | documentary | 1:00 | 1240 KB | EpicWizard — CC0-1.0 (no attribution required) |
+| `sfx-rec-footsteps-dirt` | 脚步声（土路） | foley | 0.37s | 10 KB | "Steps-Dirt_3b.OGG" by nuFF3 (https://freesound.org/people/nuFF3/sounds/477394/) — Licensed under CC BY 4.0 |
+| `sfx-rec-door-close` | 关门 | foley | 0.60s | 15 KB | wintuh — CC0-1.0 (no attribution required) |
+| `sfx-rec-door-knock` | 敲门 | foley | 0:07 | 144 KB | "Theatre 3 hits" by Aiwha (https://freesound.org/people/Aiwha/sounds/190026/) — Licensed under CC BY 4.0 |
+| `sfx-rec-sword-clash` | 刀剑碰撞 | foley | 0:01 | 31 KB | "SwordClash03" by 32cheeseman32 (https://freesound.org/people/32cheeseman32/sounds/180818/) — Licensed under CC BY 4.0 |
+
 ## License
 
-All metadata and infrastructure in this repository are released under GPL-3.0-or-later. Individual fonts and music tracks follow their respective `license` and `attribution` fields (SIL OFL 1.1 / CC-BY 4.0).
+All metadata and infrastructure in this repository are released under GPL-3.0-or-later. Individual fonts, music tracks and sound effects follow their respective `license` and `attribution` fields (SIL OFL 1.1 / CC-BY 4.0 / CC-BY 3.0 / CC0 1.0).
