@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-russia-ussr-cycles-8k",
+  "kind": "geopack",
+  "name": "俄罗斯与苏联西中部 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": 47.0,
+    "lat0": 50.0
+  },
+  "bakedBasemap": {
+    "url": "/geodata/russia-ussr-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -3100000.0,
+      -1745000.0,
+      3100000.0,
+      1745000.0
+    ],
+    "lon0": 47.0,
+    "lat0": 50.0,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 4612,
+  "frameLonLat": [
+    -6.868181994086012,
+    100.86818199408603,
+    28.526727885492495,
+    65.74229687606628
+  ]
+}

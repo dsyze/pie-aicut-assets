@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-europe-cycles-8k",
+  "kind": "geopack",
+  "name": "欧洲全境 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": 19.0,
+    "lat0": 50.0
+  },
+  "bakedBasemap": {
+    "url": "/geodata/europe-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -4200000.0,
+      -2362500.0,
+      4200000.0,
+      2362500.0
+    ],
+    "lon0": 19.0,
+    "lat0": 50.0,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 4608,
+  "frameLonLat": [
+    -53.19896147156266,
+    91.19896147156267,
+    19.041976465262742,
+    71.3693137768135
+  ]
+}

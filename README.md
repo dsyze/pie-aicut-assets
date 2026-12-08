@@ -11,6 +11,14 @@ Official downloadable assets (Cycles-baked geopacks, SIL OFL 1.1 open-source fon
 | Asset ID | Region | Resolution | Size | Release |
 | :--- | :--- | :--- | :--- | :--- |
 | `geopack-china-cycles-8k` | China & East Asia (LAEA 104°E, 35°N) | 8192×5174 WebP | 5.87 MB | `geopack-china-cycles-8k-v1.0.0` |
+| `geopack-east-china-cycles-8k` | East & Central China (LAEA 118°E, 31.5°N) | 8192×5735 WebP | 4.17 MB | `geopack-east-china-cycles-8k-v1.0.0` |
+| `geopack-europe-cycles-8k` | Europe & Mediterranean (LAEA 19°E, 50°N) | 8192×4608 WebP | 1.72 MB | `geopack-europe-cycles-8k-v1.0.0` |
+| `geopack-russia-ussr-cycles-8k` | Russia & Western USSR (LAEA 47°E, 50°N) | 8192×4612 WebP | 2.76 MB | `geopack-russia-ussr-cycles-8k-v1.0.0` |
+| `geopack-korea-east-sea-cycles-8k` | Korean Peninsula & Yellow Sea (LAEA 123°E, 34°N) | 8192×4608 WebP | 3.31 MB | `geopack-korea-east-sea-cycles-8k-v1.0.0` |
+| `geopack-pacific-cycles-8k` | Asia-Pacific Theater (LAEA 146°E, 21°N) | 8192×4608 WebP | 1.44 MB | `geopack-pacific-cycles-8k-v1.0.0` |
+| `geopack-us-east-cycles-8k` | Eastern United States (LAEA 84.5°W, 34.5°N) | 8192×5390 WebP | 1.92 MB | `geopack-us-east-cycles-8k-v1.0.0` |
+| `geopack-ukraine-cycles-8k` | Ukraine & Northern Black Sea (LAEA 31.5°E, 48.8°N) | 8192×4603 WebP | 2.25 MB | `geopack-ukraine-cycles-8k-v1.0.0` |
+| `geopack-middle-east-cycles-8k` | Middle East & Persian Gulf (LAEA 44.5°E, 30.8°N) | 8192×4600 WebP | 2.31 MB | `geopack-middle-east-cycles-8k-v1.0.0` |
 
 ## Open-Source Fonts (`fonts-ofl-v1.0.0`, SIL OFL 1.1)
 

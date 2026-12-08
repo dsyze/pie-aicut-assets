@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-pacific-cycles-8k",
+  "kind": "geopack",
+  "name": "太平洋与亚太战区 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": 146.0,
+    "lat0": 21.0
+  },
+  "bakedBasemap": {
+    "url": "/geodata/pacific-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -7466500.0,
+      -4200000.0,
+      7466500.0,
+      4200000.0
+    ],
+    "lon0": 146.0,
+    "lat0": 21.0,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 4608,
+  "frameLonLat": [
+    -179.78323735778986,
+    179.7283570942336,
+    -24.910459747136752,
+    59.49023317342541
+  ]
+}

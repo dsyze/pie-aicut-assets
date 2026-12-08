@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-middle-east-cycles-8k",
+  "kind": "geopack",
+  "name": "中东与波斯湾 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": 44.5,
+    "lat0": 30.8
+  },
+  "bakedBasemap": {
+    "url": "/geodata/middle-east-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -1300000.0,
+      -730000.0,
+      1300000.0,
+      730000.0
+    ],
+    "lon0": 44.5,
+    "lat0": 30.8,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 4600,
+  "frameLonLat": [
+    29.885510406906068,
+    59.114489593093936,
+    23.59548330550151,
+    37.368624043252645
+  ]
+}

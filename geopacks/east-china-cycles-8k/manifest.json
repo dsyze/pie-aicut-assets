@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-east-china-cycles-8k",
+  "kind": "geopack",
+  "name": "中国中东部 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": 118.0,
+    "lat0": 31.5
+  },
+  "bakedBasemap": {
+    "url": "/geodata/east-china-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -1750000.0,
+      -1336193.5153202808,
+      1750000.0,
+      1113806.4846797192
+    ],
+    "lon0": 118.0,
+    "lat0": 31.5,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 5735,
+  "frameLonLat": [
+    97.30237443016073,
+    138.6976255698393,
+    18.370532880489726,
+    41.52946169961713
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-us-east-cycles-8k",
+  "kind": "geopack",
+  "name": "美国中东部 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": -84.5,
+    "lat0": 34.5
+  },
+  "bakedBasemap": {
+    "url": "/geodata/us-east-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -1900000.0,
+      -1250000.0,
+      1900000.0,
+      1250000.0
+    ],
+    "lon0": -84.5,
+    "lat0": 34.5,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 5390,
+  "frameLonLat": [
+    -108.39708196043509,
+    -60.60291803956491,
+    21.790768429543636,
+    45.759573580651015
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "geopack-korea-east-sea-cycles-8k",
+  "kind": "geopack",
+  "name": "朝鲜半岛与黄渤海 Cycles 8K 烘焙底图",
+  "version": "1.0.0",
+  "projection": {
+    "type": "laea",
+    "lon0": 123.0,
+    "lat0": 34.0
+  },
+  "bakedBasemap": {
+    "url": "/geodata/korea-east-sea-cycles-8k/basemap.webp",
+    "boundsMeters": [
+      -2400000.0,
+      -1350000.0,
+      2400000.0,
+      1350000.0
+    ],
+    "lon0": 123.0,
+    "lat0": 34.0,
+    "mode": "cycles-basemap"
+  },
+  "width": 8192,
+  "height": 4608,
+  "frameLonLat": [
+    92.95526122574917,
+    153.04473877425085,
+    19.599410496176564,
+    46.16358156080687
+  ]
+}
